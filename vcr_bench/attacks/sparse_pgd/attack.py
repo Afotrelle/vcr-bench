@@ -10,9 +10,9 @@ class SparsePGDAttack(BaseVideoAttack):
     """Sparse projected-gradient attack for sampled videos.
 
     The sparsity budget is applied independently to each sampled clip. Inputs
-    use the repository's raw sampled-video convention (float values in
-    ``[0, 255]``); optimization is performed in the equivalent ``[0, 1]``
-    range, matching the original sparse_pgd.py step-size convention.
+    use the raw sampled-video convention (float values in ``[0, 255]``); 
+    optimization is performed in the equivalent ``[0, 1]``
+    range, to match the original sparse_pgd.py step-size convention.
     """
 
     attack_name = "sparse_pgd"
