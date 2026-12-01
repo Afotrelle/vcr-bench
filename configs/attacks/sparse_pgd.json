@@ -1,0 +1,24 @@
+{
+  "kind": "attack",
+  "name": "sparse_pgd",
+  "default_preset": "default",
+  "presets": {
+    "default": {
+      "factory_name": "sparse_pgd",
+      "params": {
+        "eps": 8.0,
+        "alpha": 1.0,
+        "steps": 20,
+        "random_start": false,
+        "momentum": 0.9
+      }
+    },
+    "strong": {
+      "inherits": "default",
+      "params": {
+        "steps": 50,
+        "eps": 16.0
+      }
+    }
+  }
+}
